@@ -12,4 +12,4 @@
 | 06/12/2026 | Khởi tạo hạ tầng nền tảng trên AWS Learner Lab: tạo 2 S3 Buckets (`img-resize-origin-24110326` private và `img-resize-cache-24110326` public-read), cấu hình Bucket Policy, gắn Tag (`Project`, `Owner`), kiểm tra `LabRole` và upload bộ dữ liệu ảnh mẫu (JPG, PNG, file lớn 4.1 MB). | Đã lưu ảnh chụp màn hình minh chứng tại `docs/evidence-week1/`. | 4.0 giờ |
 
 ### Ghi chú sử dụng công cụ AI hỗ trợ
-- Sử dụng AI (Gemini) đề phân tích đề tài, tìm hiểu về các công nghệ sử dụng, tham khảo cấu trúc cú pháp JSON của S3 Bucket Policy, tham khảo sơ đồ kiến trúc.
+- Sử dụng AI (Gemini) đề phân tích đề tài, tìm hiểu về các công nghệ sử dụng, tham khảo cấu trúc cú pháp JSON của S3 Bucket Policy, tham khảo sơ đồ kiến trúc, định dạng tài liệu markdown cho dễ nhìn.
