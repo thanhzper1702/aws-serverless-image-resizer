@@ -20,6 +20,6 @@ Hệ thống cung cấp dịch vụ xử lý và thay đổi kích thước ản
 
 ## 3. Minh chứng & Tiến độ thực hiện (4 Tuần)
 - [x] **Tuần 1:** Thiết kế kiến trúc, vẽ sơ đồ hệ thống, khởi tạo hạ tầng S3 (Origin & Cache), cấu hình Bucket Policy, Tags quản trị và kiểm tra quyền IAM `LabRole`. *(Xem ảnh chụp minh chứng tại thư mục [`docs/evidence-week1`](./docs/evidence-week1) và nhật ký tại [`week1-worklog.md`](./week1-worklog.md)).*
-- [ ] **Tuần 2:** Đóng gói Lambda Layer (Pillow), lập trình hàm Lambda xử lý resize + cache + whitelist, cấu hình API Gateway.
+- [x] **Tuần 2:** Đóng gói Lambda Layer (Pillow), lập trình hàm Lambda xử lý resize + cache + whitelist, cấu hình API Gateway.
 - [ ] **Tuần 3:** Thiết lập giám sát CloudWatch, tối ưu bộ nhớ RAM Lambda, S3 Lifecycle và tự động hóa triển khai (IaC).
 - [ ] **Tuần 4:** Chạy thực nghiệm đo lường độ trễ (Cache Hit vs. Cache Miss), thống kê chi phí AWS, quay video demo và hoàn thiện báo cáo.
