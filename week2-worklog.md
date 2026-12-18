@@ -29,9 +29,9 @@
 ### Bảng phân bổ thời gian thực hiện
 | Ngày | Nội dung công việc | Thời gian |
 | :--- | :--- | :---: |
-| 11/12/2026 | Đóng gói thư viện Pillow trên CloudShell và xuất bản Lambda Layer `pillow-py312-layer:1`. | 2.5 giờ |
-| 12/12/2026 | Khởi tạo hàm Lambda `image-resizer-function`, cấu hình biến môi trường, lập trình xử lý 4 kịch bản (`400`, `404`, `Cache Miss`, `Cache Hit`) và đẩy mã nguồn lên GitHub. | 4.0 giờ |
-| 13/12/2026 | Cấu hình API Gateway route `GET /img/{size}/{key}`, chạy kiểm thử 4 kịch bản, lưu minh chứng lên GitHub và hoàn thiện báo cáo Tuần 2. | 3.0 giờ |
+| 13/12/2026 | Đóng gói thư viện Pillow trên CloudShell và xuất bản Lambda Layer `pillow-py312-layer:1`. | 2.5 giờ |
+| 13/12/2026 | Khởi tạo hàm Lambda `image-resizer-function`, cấu hình biến môi trường, lập trình xử lý 4 kịch bản (`400`, `404`, `Cache Miss`, `Cache Hit`) và đẩy mã nguồn lên GitHub. | 4.0 giờ |
+| 15/12/2026 | Cấu hình API Gateway route `GET /img/{size}/{key}`, chạy kiểm thử 4 kịch bản, lưu minh chứng lên GitHub và hoàn thiện báo cáo Tuần 2. | 3.0 giờ |
 
 ---
 
