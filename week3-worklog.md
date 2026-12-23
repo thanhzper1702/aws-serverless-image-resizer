@@ -13,12 +13,22 @@
 
 ## 1. NỘI DUNG CÔNG VIỆC ĐÃ THỰC HIỆN (TUẦN 3)
 
-1. **Thiết lập giám sát & cảnh báo trên Amazon CloudWatch** — Commit: [`f9285b3`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/f9285b3e9f036863e2648c83411189963634543b)
+### Thống kê thời gian thực hiện
+
+| Ngày | Nội dung công việc | Số giờ | Commit đối chiếu |
+| :--- | :--- | :---: | :---: |
+| **20/12** | Thiết lập CloudWatch Dashboard (`image-resizer-dashboard`), Alarm (`image-resizer-errors-alarm`) và chụp ảnh minh chứng | 2.5 giờ | [`f9285b3`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/f9285b3e9f036863e2648c83411189963634543b) |
+| **21/12** | Chạy benchmark RAM Lambda (`256 / 512 / 1024 MB`) với ảnh `anhlon.jpg`, lập bảng so sánh tốc độ và lưu minh chứng | 2.0 giờ | [`bde03b9`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/bde03b9) |
+| **22/12** | Cấu hình S3 Lifecycle rule `expire-cached-images-30-days` cho `img-resize-cache-24110326` và kiểm tra trạng thái | 1.5 giờ | [`0b4bb65`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/0b4bb65) |
+| **23/12** | Viết `scripts/deploy.sh`, xử lý lỗi CloudShell, chạy smoke tests (`400`, `404`, `302 X-Cache: HIT`) và hoàn thiện `week3-worklog.md` | 3.0 giờ | [`4ff4f62`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/4ff4f62), [`8d658d1`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/8d658d1) |
+| **Tổng cộng** | | **9.0 giờ** | |
+
+1. **Thiết lập giám sát & cảnh báo trên Amazon CloudWatch** 
    - Tạo dashboard `image-resizer-dashboard` theo dõi `Invocations`, `Duration`, `Errors`, `Throttles` của hàm `image-resizer-function`.
    - Tạo cảnh báo `image-resizer-errors-alarm` với điều kiện `Errors >= 1` trong chu kỳ 1 phút (trạng thái `OK`).
    - Bắn tập request kiểm thử đa kịch bản xác nhận biểu đồ cập nhật đủ `6` invocations, `0` errors.
 
-2. **Thử nghiệm tối ưu bộ nhớ RAM Lambda (`256 / 512 / 1024 MB`)** — Commit: [`bde03b9`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/bde03b9)
+2. **Thử nghiệm tối ưu bộ nhớ RAM Lambda (`256 / 512 / 1024 MB`)** 
    - Chạy benchmark tự động trên ảnh lớn `anhlon.jpg` (4.1 MB) ở kích thước `1024x768`, xóa cache trước mỗi lượt để đo chính xác cả `Cache MISS` và `Cache HIT`:
 
    | Mức RAM Lambda | Cache MISS (Resize + Lưu S3) | Cache HIT (Đọc thẳng từ Cache) | Chênh lệch tốc độ |
@@ -29,10 +39,10 @@
 
    - **Kết luận:** Mức **`512 MB`** là điểm cân bằng tối ưu giữa tốc độ xử lý (giảm gần một nửa thời gian so với 256 MB) và chi phí vận hành. Sau khi benchmark đã trả cấu hình hàm về `512 MB`.
 
-3. **Cấu hình S3 Lifecycle 30 ngày cho Cache Bucket** — Commit: [`0b4bb65`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/0b4bb65)
+3. **Cấu hình S3 Lifecycle 30 ngày cho Cache Bucket**
    - Thiết lập rule `expire-cached-images-30-days` (`Enabled`) áp dụng toàn bộ bucket `img-resize-cache-24110326` để tự động xóa ảnh cache sau 30 ngày (`Day 30 - Objects expire`), giữ nguyên `img-resize-origin-24110326` không bị ảnh hưởng.
 
-4. **Xây dựng kịch bản triển khai tự động (`scripts/deploy.sh`)** — Commit code: [`4ff4f62`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/4ff4f62) | Commit ảnh chạy thử: [`8d658d1`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/8d658d1)
+4. **Xây dựng kịch bản triển khai tự động (`scripts/deploy.sh`)** 
    - Viết script Bash tự động đóng gói `src/lambda_function.py`, cập nhật mã nguồn và cấu hình (`512 MB`, `15s`, biến môi trường), đồng thời chạy kiểm thử hồi quy (`400`, `404`, `302 X-Cache: HIT`).
 
 ---
