@@ -67,7 +67,6 @@
 ---
 
 ## 4. NHẬT KÝ SỬ DỤNG AI HỖ TRỢ (AI LOG)
-## 4. NHẬT KÝ SỬ DỤNG AI HỖ TRỢ (AI LOG)
 
 ### AI Hỗ Trợ 1: Viết script benchmark RAM Lambda (`256 / 512 / 1024 MB`)
 - **Công cụ:** Gemini
