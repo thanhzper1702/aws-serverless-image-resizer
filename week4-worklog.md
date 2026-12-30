@@ -14,10 +14,10 @@
 
 | *Ngày* | *Nội dung công việc* | *Số giờ* | *Commit đối chiếu* |
 | ----- | ----- | ----- | ----- |
-| *26/12* | Viết và chạy `scripts/test_e2e.py` trên CloudShell để kiểm thử E2E (`400`, `404`) và đo độ trễ Cache HIT vs. MISS trên 3 kích thước | 2.5 giờ | `5e9971d` `84fa97a`|
-| *27/12* | Thống kê chi phí thực tế trên AWS Billing & Cost Explorer (01/12–26/12/2026) và đối chiếu ngân sách $50 Learner Lab | 1.5 giờ | `d521021` |
-| *28/12* | Viết `scripts/teardown.sh`, Chuẩn bị kịch bản demo, quay video trình bày kiến trúc, demo trực tiếp Chrome DevTools (`302`, `X-Cache: MISS/HIT`), CloudWatch & Cost Explorer | 3.5 giờ | `b9e70e5` |
-| *29/12* | Chạy `scripts/teardown.sh` dọn dẹp sạch toàn bộ tài nguyên trên AWS (`us-east-1`), chụp ảnh minh chứng và hoàn thiện `week4-worklog.md` | 1.0 giờ | `182180d` |
+| *26/12* | Viết và chạy `scripts/test_e2e.py` trên CloudShell để kiểm thử E2E (`400`, `404`) và đo độ trễ Cache HIT vs. MISS trên 3 kích thước | 2.5 giờ | [`5e9971d`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/5e9971d) [`84fa97a`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/84fa97a) |
+| *27/12* | Thống kê chi phí thực tế trên AWS Billing & Cost Explorer (01/12–26/12/2026) và đối chiếu ngân sách $50 Learner Lab | 1.5 giờ | [`d521021`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/d521021) |
+| *28/12* | Viết `scripts/teardown.sh`, Chuẩn bị kịch bản demo, quay video trình bày kiến trúc, demo trực tiếp Chrome DevTools (`302`, `X-Cache: MISS/HIT`), CloudWatch & Cost Explorer | 3.5 giờ | [`b9e70e5`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/b9e70e5) |
+| *29/12* | Chạy `scripts/teardown.sh` dọn dẹp sạch toàn bộ tài nguyên trên AWS (`us-east-1`), chụp ảnh minh chứng và hoàn thiện `week4-worklog.md` | 1.0 giờ | [`182180d`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/182180d) |
 | *Tổng cộng* | | *8.5 giờ* | |
 
 1. *Kiểm thử tổng thể End-to-End và đo lường độ trễ (`scripts/test_e2e.py`)*
@@ -47,10 +47,9 @@
 
 | *STT* | *Tên file ảnh* | *Nội dung minh chứng* | *Commit* |
 | ----- | ----- | ----- | ----- |
-| 01 | *01-e2e-latency-stats.png* | Kết quả chạy `scripts/test_e2e.py` (3/3 PASS, MISS 1717.2 ms vs. HIT 51.0 ms) | *5e9971d* |
-| 02 | *02-aws-cost-explorer.png* | Báo cáo chi phí thực tế AWS Cost Explorer ($0.57 / $50) | *d521021* |
-| 03 | *03-teardown-cleanup-proof.png* | Kết quả chạy `./scripts/teardown.sh` xóa sạch tài nguyên AWS | *182180d* |
-
+| 01 | [`01-e2e-latency-stats.png`](docs/evidence-week4/01-e2e-latency-stats.png) | Kết quả chạy `scripts/test_e2e.py` (3/3 PASS, MISS 1717.2 ms vs. HIT 51.0 ms) | [`5e9971d`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/5e9971d) |
+| 02 | [`02-aws-cost-explorer.png`](docs/evidence-week4/02-aws-cost-explorer.png) | Báo cáo chi phí thực tế AWS Cost Explorer ($0.57 / $50) | [`d521021`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/d521021) |
+| 03 | [`03-teardown-cleanup-proof.png`](docs/evidence-week4/03-teardown-cleanup-proof.png) | Kết quả chạy `./scripts/teardown.sh` xóa sạch tài nguyên AWS | [`182180d`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/182180d) |
 ## 3. TỔNG KẾT ĐỒ ÁN
 
 1. Hoàn thiện toàn bộ kiến trúc Serverless On-Demand Image Resizer (API Gateway + Lambda Python/Pillow + S3 Origin/Cache).
