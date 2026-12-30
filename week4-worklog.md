@@ -16,8 +16,8 @@
 | ----- | ----- | ----- | ----- |
 | *26/12* | Viết và chạy `scripts/test_e2e.py` trên CloudShell để kiểm thử E2E (`400`, `404`) và đo độ trễ Cache HIT vs. MISS trên 3 kích thước | 2.5 giờ | [`5e9971d`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/5e9971d) [`84fa97a`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/84fa97a) |
 | *27/12* | Thống kê chi phí thực tế trên AWS Billing & Cost Explorer (01/12–26/12/2026) và đối chiếu ngân sách $50 Learner Lab | 1.5 giờ | [`d521021`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/d521021) |
-| *28/12* | Viết `scripts/teardown.sh`, Chuẩn bị kịch bản demo, quay video trình bày kiến trúc, demo trực tiếp Chrome DevTools (`302`, `X-Cache: MISS/HIT`), CloudWatch & Cost Explorer | 3.5 giờ | [`b9e70e5`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/b9e70e5) |
-| *29/12* | Chạy `scripts/teardown.sh` dọn dẹp sạch toàn bộ tài nguyên trên AWS (`us-east-1`), chụp ảnh minh chứng và hoàn thiện `week4-worklog.md` | 1.0 giờ | [`182180d`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/182180d) |
+| *29/12* | Viết `scripts/teardown.sh`, Chuẩn bị kịch bản demo, quay video trình bày kiến trúc, demo trực tiếp Chrome DevTools (`302`, `X-Cache: MISS/HIT`), CloudWatch & Cost Explorer | 3.5 giờ | [`b9e70e5`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/b9e70e5) |
+| *30/12* | Chạy `scripts/teardown.sh` dọn dẹp sạch toàn bộ tài nguyên trên AWS (`us-east-1`), chụp ảnh minh chứng và hoàn thiện `week4-worklog.md` | 1.0 giờ | [`182180d`](https://github.com/thanhzper1702/aws-serverless-image-resizer/commit/182180d) |
 | *Tổng cộng* | | *8.5 giờ* | |
 
 1. *Kiểm thử tổng thể End-to-End và đo lường độ trễ (`scripts/test_e2e.py`)*
